@@ -4,6 +4,7 @@ title: THE WEEKLY DAEMON
 
 ## ARCHIVE
 
+- [**Vol.40** (12/9-12/16)](2026-12-09_12-16) · <a href="2026-12-09_12-16/vol-40.pdf" target="_blank" rel="noopener">PDF</a>
 - [**Vol.39** (12/2-12/9)](2026-12-02_12-09) · <a href="2026-12-02_12-09/vol-39.pdf" target="_blank" rel="noopener">PDF</a>
 - [**Vol.38** (11/25-12/2)](2026-11-25_12-02) · <a href="2026-11-25_12-02/vol-38.pdf" target="_blank" rel="noopener">PDF</a>
 - [**Vol.37** (11/18-11/25)](2026-11-18_11-25) · <a href="2026-11-18_11-25/vol-37.pdf" target="_blank" rel="noopener">PDF</a>

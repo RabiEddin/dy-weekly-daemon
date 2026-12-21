@@ -13,10 +13,10 @@ sleep 1
 (uv run --with pypdf --with pillow --with pdfminer.six python3 src/badge_server.py &)
 
 if [[ "${AI_SEARCH:-1}" == "0" ]]; then
-  cd site && exec npx quartz build --serve --port 8081
+  cd site && exec npx quartz build --serve --port 8081 --wsPort 8083
 fi
 
 (uv run src/ai_search_server.py --port 8081 --upstream http://127.0.0.1:8082 > /tmp/ai_search_server.log 2>&1 &)
 trap 'pkill -f "src/ai_search_server.py" 2>/dev/null' EXIT INT TERM
 echo "AI 검색 프록시: http://localhost:8081  (Quartz 내부 :8082 · 로그 /tmp/ai_search_server.log)"
-cd site && npx quartz build --serve --port 8082
+cd site && npx quartz build --serve --port 8082 --wsPort 8083  # 3001은 rocket app-api 포트라 피함

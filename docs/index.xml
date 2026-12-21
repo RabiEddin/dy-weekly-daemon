@@ -9,8 +9,14 @@
     <title>THE WEEKLY DAEMON</title>
     <link>https://weekly-daemon.searchdoc.ai/</link>
     <guid>https://weekly-daemon.searchdoc.ai/</guid>
-    <description><![CDATA[ ARCHIVE Vol.39 (12/2-12/9) · PDF Vol.38 (11/25-12/2) · PDF Vol.37 (11/18-11/25) · PDF Vol.36 (11/11-11/18) · PDF Vol.35 (11/4-11/11) · PDF Vol.34 (10/28-11/4) · PDF Vol.33 (10/21-10/28) · PDF Vol.32 (10/15-10/21) · PDF Vol.31 (10/8-10/15) · PDF Vol.30 (10/1-10/8) · PDF Vol.29 (9/24-10/1) · PDF Vol.2... ]]></description>
-    <pubDate>Wed, 09 Dec 2026 01:26:26 GMT</pubDate>
+    <description><![CDATA[ ARCHIVE Vol.40 (12/9-12/16) · PDF Vol.39 (12/2-12/9) · PDF Vol.38 (11/25-12/2) · PDF Vol.37 (11/18-11/25) · PDF Vol.36 (11/11-11/18) · PDF Vol.35 (11/4-11/11) · PDF Vol.34 (10/28-11/4) · PDF Vol.33 (10/21-10/28) · PDF Vol.32 (10/15-10/21) · PDF Vol.31 (10/8-10/15) · PDF Vol.30 (10/1-10/8) · PDF Vol.... ]]></description>
+    <pubDate>Wed, 16 Dec 2026 01:44:12 GMT</pubDate>
+  </item><item>
+    <title>Vol.40 (12/9-12/16)</title>
+    <link>https://weekly-daemon.searchdoc.ai/2026-12-09_12-16/</link>
+    <guid>https://weekly-daemon.searchdoc.ai/2026-12-09_12-16/</guid>
+    <description><![CDATA[ THE WEEKLY DAEMONVol.40 12/9 - 12/16WEEKLY TECH &amp; AI DIGEST10 Articles This Week CLAUDE’S PICK Fermisense: 루프 트랜스포머로 의료기기 입찰 규정 준수 검증 의료기기 공급업체가 병원 입찰에서 모든 요구사항을 충족하는지 증명하기 어려운 문제를 해결하기 위해 Gemma 4 31B 모델을 루프 트랜스포머와 자체 증류 기법으로 fine-tune했다. ]]></description>
+    <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
   </item><item>
     <title>Vol.39 (12/2-12/9)</title>
     <link>https://weekly-daemon.searchdoc.ai/2026-12-02_12-09/</link>
@@ -59,12 +65,6 @@
     <guid>https://weekly-daemon.searchdoc.ai/2026-10-15_10-21/</guid>
     <description><![CDATA[ THE WEEKLY DAEMONVol.32 10/15 - 10/21WEEKLY TECH &amp; AI DIGEST17 Articles This Week CLAUDE’S PICK Helix Foundry — 로컬 기반 데이터 워크스페이스 기업 데이터가 여러 소스에 산재되어 통합 분석이 어려운 문제를 해결하는 로컬 우선 데이터 워크스페이스. ]]></description>
     <pubDate>Tue, 20 Oct 2026 15:00:00 GMT</pubDate>
-  </item><item>
-    <title>Vol.31 (10/8-10/15)</title>
-    <link>https://weekly-daemon.searchdoc.ai/2026-10-08_10-15/</link>
-    <guid>https://weekly-daemon.searchdoc.ai/2026-10-08_10-15/</guid>
-    <description><![CDATA[ THE WEEKLY DAEMONVol.31 10/8 - 10/15WEEKLY TECH &amp; AI DIGEST20 Articles This Week CLAUDE’S PICK LightOnOCR-3-4B: 고성능 OCR 및 레이아웃 추출 통합 모델 문서 이미지에서 텍스트와 레이아웃을 정확히 추출해야 하는 OCR 작업에서 별도의 모델이 필요했던 문제를 해결한다. ]]></description>
-    <pubDate>Wed, 14 Oct 2026 15:00:00 GMT</pubDate>
   </item>
     </channel>
   </rss>
