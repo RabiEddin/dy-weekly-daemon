@@ -9,8 +9,14 @@
     <title>THE WEEKLY DAEMON</title>
     <link>https://weekly-daemon.searchdoc.ai/</link>
     <guid>https://weekly-daemon.searchdoc.ai/</guid>
-    <description><![CDATA[ ARCHIVE Vol.40 (12/9-12/16) · PDF Vol.39 (12/2-12/9) · PDF Vol.38 (11/25-12/2) · PDF Vol.37 (11/18-11/25) · PDF Vol.36 (11/11-11/18) · PDF Vol.35 (11/4-11/11) · PDF Vol.34 (10/28-11/4) · PDF Vol.33 (10/21-10/28) · PDF Vol.32 (10/15-10/21) · PDF Vol.31 (10/8-10/15) · PDF Vol.30 (10/1-10/8) · PDF Vol.... ]]></description>
-    <pubDate>Wed, 16 Dec 2026 01:44:12 GMT</pubDate>
+    <description><![CDATA[ ARCHIVE Vol.41 (12/16-12/23) · PDF Vol.40 (12/9-12/16) · PDF Vol.39 (12/2-12/9) · PDF Vol.38 (11/25-12/2) · PDF Vol.37 (11/18-11/25) · PDF Vol.36 (11/11-11/18) · PDF Vol.35 (11/4-11/11) · PDF Vol.34 (10/28-11/4) · PDF Vol.33 (10/21-10/28) · PDF Vol.32 (10/15-10/21) · PDF Vol.31 (10/8-10/15) · PDF Vo... ]]></description>
+    <pubDate>Wed, 23 Dec 2026 01:24:31 GMT</pubDate>
+  </item><item>
+    <title>Vol.41 (12/16-12/23)</title>
+    <link>https://weekly-daemon.searchdoc.ai/2026-12-16_12-23/</link>
+    <guid>https://weekly-daemon.searchdoc.ai/2026-12-16_12-23/</guid>
+    <description><![CDATA[ THE WEEKLY DAEMONVol.41 12/16 - 12/23WEEKLY TECH &amp; AI DIGEST32 Articles This Week CLAUDE’S PICK OCRia-nano-1.5 — CPU 기반 32M 파라미터 문서 파싱 모델 GPU 없이 CPU만으로 스캔 PDF와 이미지를 구조화된 마크다운으로 변환하는 문서 파싱 모델의 한계를 해결한다. ]]></description>
+    <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
   </item><item>
     <title>Vol.40 (12/9-12/16)</title>
     <link>https://weekly-daemon.searchdoc.ai/2026-12-09_12-16/</link>
@@ -59,12 +65,6 @@
     <guid>https://weekly-daemon.searchdoc.ai/2026-10-21_10-28/</guid>
     <description><![CDATA[ THE WEEKLY DAEMONVol.33 10/21 - 10/28WEEKLY TECH &amp; AI DIGEST43 Articles This Week CLAUDE’S PICK MMEnterprise-Bench: 진화하는 직장 기록에 대한 엔터프라이즈 에이전트 평가 팀 협업을 통해 지속적으로 변하는 직장 기록에서 신뢰할 수 있는 질의응답을 수행하는 엔터프라이즈 에이전트 개발 시 발생하는 문제를 해결하기 위해 MMEnterprise-Bench를 소개한다. ]]></description>
     <pubDate>Tue, 27 Oct 2026 15:00:00 GMT</pubDate>
-  </item><item>
-    <title>Vol.32 (10/15-10/21)</title>
-    <link>https://weekly-daemon.searchdoc.ai/2026-10-15_10-21/</link>
-    <guid>https://weekly-daemon.searchdoc.ai/2026-10-15_10-21/</guid>
-    <description><![CDATA[ THE WEEKLY DAEMONVol.32 10/15 - 10/21WEEKLY TECH &amp; AI DIGEST17 Articles This Week CLAUDE’S PICK Helix Foundry — 로컬 기반 데이터 워크스페이스 기업 데이터가 여러 소스에 산재되어 통합 분석이 어려운 문제를 해결하는 로컬 우선 데이터 워크스페이스. ]]></description>
-    <pubDate>Tue, 20 Oct 2026 15:00:00 GMT</pubDate>
   </item>
     </channel>
   </rss>

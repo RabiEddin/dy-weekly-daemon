@@ -14,6 +14,10 @@ BUILD="$SITE/public-publish"
 drafts=$(grep -l "^draft: true$" "$PROJECT"/newspaper/*/index.md 2>/dev/null || true)
 [ -n "$drafts" ] && echo "ℹ️  발행 제외(draft): $drafts"
 
+# 0.5) 웹에서 눌러 둔 배지(data/badge_pending.json)를 md·PDF·위키에 반영.
+#   발행 버튼으로 실행하면 배지 서버가 이미 반영한 뒤라 할 일이 없고, 이 스크립트를 직접 돌릴 때를 위한 것.
+uv run --with pypdf --with pillow --with pdfminer.six python3 "$PROJECT/src/badge_server.py" --apply
+
 # 1) remove-draft 켠 발행 빌드 (별도 출력 폴더 — 로컬 프리뷰 8081엔 영향 없음)
 cd "$SITE"
 perl -0pi -e 's/(remove-draft\n\s*enabled: )false/${1}true/' quartz.config.yaml
