@@ -9,8 +9,14 @@
     <title>THE WEEKLY DAEMON</title>
     <link>https://weekly-daemon.searchdoc.ai/</link>
     <guid>https://weekly-daemon.searchdoc.ai/</guid>
-    <description><![CDATA[ ARCHIVE Vol.41 (12/16-12/23) · PDF Vol.40 (12/9-12/16) · PDF Vol.39 (12/2-12/9) · PDF Vol.38 (11/25-12/2) · PDF Vol.37 (11/18-11/25) · PDF Vol.36 (11/11-11/18) · PDF Vol.35 (11/4-11/11) · PDF Vol.34 (10/28-11/4) · PDF Vol.33 (10/21-10/28) · PDF Vol.32 (10/15-10/21) · PDF Vol.31 (10/8-10/15) · PDF Vo... ]]></description>
-    <pubDate>Wed, 23 Dec 2026 01:24:31 GMT</pubDate>
+    <description><![CDATA[ ARCHIVE Vol.42 (12/23-12/30) · PDF Vol.41 (12/16-12/23) · PDF Vol.40 (12/9-12/16) · PDF Vol.39 (12/2-12/9) · PDF Vol.38 (11/25-12/2) · PDF Vol.37 (11/18-11/25) · PDF Vol.36 (11/11-11/18) · PDF Vol.35 (11/4-11/11) · PDF Vol.34 (10/28-11/4) · PDF Vol.33 (10/21-10/28) · PDF Vol.32 (10/15-10/21) · PDF V... ]]></description>
+    <pubDate>Wed, 30 Dec 2026 01:22:21 GMT</pubDate>
+  </item><item>
+    <title>Vol.42 (12/23-12/30)</title>
+    <link>https://weekly-daemon.searchdoc.ai/2026-12-23_12-30/</link>
+    <guid>https://weekly-daemon.searchdoc.ai/2026-12-23_12-30/</guid>
+    <description><![CDATA[ THE WEEKLY DAEMONVol.42 12/23 - 12/30WEEKLY TECH &amp; AI DIGEST19 Articles This Week CLAUDE’S PICK Gradiated: 의사결정 모델 학습을 위한 오픈소스 도구 반복적인 판단 업무에서 범용 LLM 대신 특화된 의사결정 모델을 사용하면 효율성이 높다는 문제 인식 아래, Gradiated는 오픈소스 학습 도구 grad와 의사결정 모델 linden-1을 제공한다. ]]></description>
+    <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
   </item><item>
     <title>Vol.41 (12/16-12/23)</title>
     <link>https://weekly-daemon.searchdoc.ai/2026-12-16_12-23/</link>
@@ -59,12 +65,6 @@
     <guid>https://weekly-daemon.searchdoc.ai/2026-10-28_11-04/</guid>
     <description><![CDATA[ THE WEEKLY DAEMONVol.34 10/28 - 11/4WEEKLY TECH &amp; AI DIGEST38 Articles This Week CLAUDE’S PICK MemoryAgentBench: 에이전트 메모리의 구식 정보 문제 메모리 에이전트 벤치마크가 검색과 답변 생성을 단일 점수로 계산하면서 실패 원인을 파악하기 어려운 문제를 지적한 연구. ]]></description>
     <pubDate>Tue, 03 Nov 2026 15:00:00 GMT</pubDate>
-  </item><item>
-    <title>Vol.33 (10/21-10/28)</title>
-    <link>https://weekly-daemon.searchdoc.ai/2026-10-21_10-28/</link>
-    <guid>https://weekly-daemon.searchdoc.ai/2026-10-21_10-28/</guid>
-    <description><![CDATA[ THE WEEKLY DAEMONVol.33 10/21 - 10/28WEEKLY TECH &amp; AI DIGEST43 Articles This Week CLAUDE’S PICK MMEnterprise-Bench: 진화하는 직장 기록에 대한 엔터프라이즈 에이전트 평가 팀 협업을 통해 지속적으로 변하는 직장 기록에서 신뢰할 수 있는 질의응답을 수행하는 엔터프라이즈 에이전트 개발 시 발생하는 문제를 해결하기 위해 MMEnterprise-Bench를 소개한다. ]]></description>
-    <pubDate>Tue, 27 Oct 2026 15:00:00 GMT</pubDate>
   </item>
     </channel>
   </rss>
